@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images, Audio and Video</title>
+</head>
+<body>
+    <h1>Image</h1>
+    <img src="images/webdev.jpg" alt="Web Developer" width="300"><hr>
+    
+    <h2>Clickable Image Link</h2>
+    <figure>
+        <a href="https://www.pexels.com" rel="noopener noreferrer" target="_blank">
+        <img src="images/webdev.jpg" alt="Web Developer" width="300">
+        </a>
+        <figcaption>Pexels.com</figcaption>
+    </figure><hr>
+
+    <h2>Audio</h2>
+    <audio controls loop>
+        <source src="media/Seyi_vibez.mp3" type="audio/mpeg">
+        <source src="media/Seyi_vibez.ogg" type="audio/ogg">
+        <source src="media/Seyi_vibez.wav" type="audio/wav">
+        Your browser does not support the audio element.
+    </audio><hr>
+
+    <h2>Video</h2>
+    <video controls width="300" height="200" loop autoplay>
+        <source src="media/Web-Developer.mp4" type="video/mp4">
+        <source src="media/Web-Developer.ogg" type="video/ogg">
+        <source src="media/Web-Developer.webm" type="video/webm">
+        Your browser does not support the video tag.
+    </video><hr>
+
+    <h2>YouTube Video</h2>
+    <iframe src="https://www.youtube.com/embed/XbnHOV5KPb0"
+            width="300" height="200" title="YouTube video player" 
+            style="border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen>
+    </iframe>
+
+</body>
+</html>
