@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>REGISTRATION FORM</h1>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+
+            <label for="fullname">Full name</label>
+            <input type="text" id="fullname" name="fullname" required>
+           
+        <p>
+            <label for="Email">Email</label>
+            <input type="email" id="Email" name="email" required>
+        </fieldset>
+
+        <br>
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+        <p>
+            <label for="dateofbirth">Date of birth</label>
+            <input type="date" id="dateofbirth" name="dateofbirth" required>
+        <fieldset>
+            <legend>Gender</legend>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+
+            <label for="female">female</label>
+            <input type="radio" id="female" name="gender" value="female" required>
+
+            <label for="other">other</label>
+            <input type="radio" id="other" name="gender" value="other" required>
+
+        </fieldset>
+
+        <p>
+        <fieldset>
+            <legend>Course</legend>
+            <label for="course">Select Course:</label>
+            <select id="course" name="course" required>
+                <option value="" disabled selected>--Select an option</option>
+                <option Value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="Javascript">Javascript</option>
+            </select>
+        </fieldset>
+
+        <p>
+        <fieldset>
+            <legend>Interest & Message</legend>
+            <p>Interest:</p>
+            
+            <label for="HTML">HTML</label>
+            <input type="checkbox" id="HTML" name="interests" value="HTML" required>
+            <label for="CSS">CSS</label>
+            <input type="checkbox" id="CSS" name="interests" value="CSS" required>
+            <label for="Javascript">Javascript</label>
+            <input type="checkbox" id="Javascript" name="interests" value="Javascript" required>
+           
+            <p>Message:</p>
+            <textarea id="message" name="message" rows="4" cols="40" placeholder="Enter your message here..."></textarea>
+        </fieldset>
+
+        <p>
+        <button type="Submit">Submit</button>
+        <button type="Reset">Reset</button>
+        </fieldset>
+    </form>
+    
+</body>
+</html>
