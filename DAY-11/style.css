@@ -1,0 +1,30 @@
+#title {
+    color: red;
+}
+
+h1 {
+    color: purple;
+}
+
+.heading {
+    color: green;
+}
+
+.heading {
+    color: teal;
+}
+
+body {
+    color: darkslategray;
+    font-family: Arial, san-serif;
+    border: 3px solid black;
+}
+
+/* 
+Specificity Scores (inline, ID, class, element):
+1. h1          -> 0,0,0,1
+2. .heading    -> 0,0,1,0
+3. #title      -> 0,1,0,0
+4. .box h1     -> 0,0,1,1
+5. nav a       -> 0,0,0,2
+*/
