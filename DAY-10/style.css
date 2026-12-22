@@ -1,0 +1,43 @@
+body {
+  background-color: #cce1fc;
+  font-family: Arial, sans-serif;
+  color: #333333;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  color: #1a2b4c;
+  margin-bottom: 10px;
+}
+
+#main-title {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #dce3ec;
+}
+
+nav a {
+  font-weight: bold;
+  margin-right: 15px;
+  color: #1a2b4c;
+}

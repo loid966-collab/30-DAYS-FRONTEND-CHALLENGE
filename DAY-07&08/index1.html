@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images, Audio, and Video Showcase</title>
+    <meta name="description" content="A semantic HTML webpage demonstrating responsive images, clickable figures, local audio and video players, and embedded YouTube media.">
+    <meta name="author" content="Your Name">
+    <link rel="icon" href="DAY-04.html/favicon-96x96.png" type="image/png">
+</head>
+<body>
+    <header>
+        <h1>Images, Audio, and Video Showcase</h1>
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#images">Images</a></li>
+                <li><a href="#audio">Audio</a></li>
+                <li><a href="#video">Video</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Self-Contained Overview Article -->
+        <article id="overview">
+            <h2>About This Media Gallery</h2>
+            <p>This page demonstrates how to embed different types of multimedia in HTML5—including standard images, linked figures, local audio tracks, self-hosted videos, and YouTube embeds—using clean semantic structure.</p>
+        </article>
+        <hr>
+
+        <!-- Images Section -->
+        <section id="images">
+            <h2>Image</h2>
+            <img src="images/webdev.jpg" alt="Web Developer" width="300">
+            <hr>
+
+            <h2>Clickable Image Link</h2>
+            <figure>
+                <a href="https://www.pexels.com" rel="noopener noreferrer" target="_blank">
+                    <img src="images/webdev.jpg" alt="Web Developer" width="300">
+                </a>
+                <figcaption>Pexels.com</figcaption>
+            </figure>
+        </section>
+        <hr>
+
+        <!-- Audio Section -->
+        <section id="audio">
+            <h2>Audio</h2>
+            <audio controls loop>
+                <source src="media/Seyi_vibez.mp3" type="audio/mpeg">
+                <source src="media/Seyi_vibez.ogg" type="audio/ogg">
+                <source src="media/Seyi_vibez.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+        <hr>
+
+        <!-- Video Section -->
+        <section id="video">
+            <h2>Video</h2>
+            <video controls width="300" height="200" loop autoplay muted>
+                <source src="media/Web Developer.mp4" type="video/mp4">
+                <source src="media/Web Developer.ogg" type="video/ogg">
+                <source src="media/Web Developer.webm" type="video/webm">
+                Your browser does not support the video tag.
+            </video>
+            <hr>
+
+            <h2>YouTube Video</h2>
+            <iframe src="https://www.youtube.com/embed/XbnHOV5KPb0"
+                    width="300" height="200" title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- Side Content -->
+        <aside>
+            <h3>Media Quick Facts</h3>
+            <ul>
+                <li><strong>Image Format:</strong> JPEG with descriptive <code>alt</code> text</li>
+                <li><strong>Audio Track:</strong> Seyi Vibez (MP3, OGG, and WAV fallbacks)</li>
+                <li><strong>Browser Tip:</strong> Autoplaying videos require the <code>muted</code> attribute in modern browsers</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Your Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>
