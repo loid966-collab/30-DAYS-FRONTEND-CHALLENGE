@@ -16,6 +16,11 @@ body {
   padding: 0;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 h1, h2, h3 {
   font-family: 'Montserrat', sans-serif;
   color: #1b365d;
@@ -24,13 +29,14 @@ h1, h2, h3 {
 
 .navbar {
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
+  gap: 0.75rem;
   position: sticky;
   top: 0;
   z-index: 100;
   background-color: #1b365d;
-  padding: 0.95rem 2rem;
+  padding: 0.95rem 1.5rem;
   border-bottom: 2px solid hsl(199, 89%, 48%);
 }
 
@@ -44,7 +50,9 @@ h1, h2, h3 {
 
 .navbar ul {
   display: flex;
-  gap: 20px;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -100,14 +108,14 @@ h1, h2, h3 {
 
 #main-title {
   color: white;
-  font-size: 2.25rem;
-  letter-spacing: 3px;
+  font-size: 1.75rem;
+  letter-spacing: 2px;
   text-transform: uppercase;
   margin-bottom: 0.5rem;
 }
 
 #top p {
-  font-size: 1.1rem;
+  font-size: 1rem;
   letter-spacing: 1px;
   margin-top: 0;
 }
@@ -120,10 +128,11 @@ main {
 
 .card {
   background-color: white;
-  padding: 1.75rem;
+  padding: 1.25rem;
   margin-bottom: 1.5rem;
   border-radius: 8px;
   border-left: 4px solid hsl(199, 89%, 48%);
+  overflow-x: auto;
 }
 
 #bio figure {
@@ -161,7 +170,7 @@ main {
 }
 
 h2 {
-  font-size: 1.45rem;
+  font-size: 1.35rem;
   letter-spacing: 0.5px;
   margin-top: 0;
 }
@@ -219,7 +228,7 @@ button[type="submit"] {
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: 1fr;
   gap: 16px;
 }
 
@@ -230,10 +239,6 @@ button[type="submit"] {
   object-fit: cover;
   border-radius: 6px;
   border: 1px solid #cbd5e1;
-}
-
-.gallery .featured {
-  grid-column: span 2;
 }
 
 video {
@@ -269,34 +274,58 @@ footer a {
   font-weight: 600;
 }
 
-@media (max-width: 768px) {
+@media (min-width: 768px) {
   .navbar {
-    flex-direction: column;
-    gap: 12px;
-    padding: 1rem;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.95rem 2rem;
   }
 
   .navbar ul {
-    gap: 15px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  #top {
-    min-height: 45vh;
-    padding: 1.5rem 1rem;
+    flex-direction: row;
+    gap: 20px;
   }
 
   #main-title {
-    font-size: 1.65rem;
-    letter-spacing: 2px;
+    font-size: 2.25rem;
+    letter-spacing: 3px;
+  }
+
+  #top p {
+    font-size: 1.1rem;
   }
 
   .card {
-    padding: 1.25rem;
+    padding: 1.75rem;
+  }
+
+  h2 {
+    font-size: 1.45rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .gallery .featured {
-    grid-column: span 1;
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    font-size: 1.125rem;
+  }
+
+  main {
+    max-width: 1100px;
+  }
+
+  #main-title {
+    font-size: 2.5rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
