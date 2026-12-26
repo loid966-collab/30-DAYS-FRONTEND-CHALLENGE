@@ -90,7 +90,7 @@ h1, h2, h3 {
   min-height: 75vh;
   padding: 80px 20px;
   background: linear-gradient(rgba(17, 17, 17, 0.75), rgba(17, 17, 17, 0.85)),
-              url('../images/hero.jpg') center/cover no-repeat;
+              url('../images/photo4.jpg') center/cover no-repeat;
   display: flex;
   justify-content: center;
   align-items: center;
