@@ -28,6 +28,10 @@ body {
   line-height: 1.6;
 }
 
+.logo span {
+  color: var(--text-light);
+}
+
 h1, h2, h3 {
   font-family: var(--font-heading);
   line-height: 1.2;
