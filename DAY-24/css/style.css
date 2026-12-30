@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.highlight {
+  color: teal;
+  background-color: #e0f7fa;
+  padding: 10px;
+}
+
+.happy-mood {
+  background-color: #fff9c4;
+}
+
+img {
+    height: 100px;
+    width: 100px;
+}
